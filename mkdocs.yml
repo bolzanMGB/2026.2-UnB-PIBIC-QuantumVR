@@ -5,7 +5,6 @@ theme:
   palette:
     scheme: slate
     primary: black
-    accent: red
   features:
     - navigation.tabs
     - navigation.sections
@@ -28,9 +27,27 @@ extra_javascript:
 
 nav:
   - Home: index.md
-  - Fundamentos:
-    - Evolução Histórica dos Modelos Atômicos: 01-fundamentos/1.1-historico-modelos.md 
-    - Modelo Atômico Atual: 01-fundamentos/1.2-modelo-atual.md 
-  - Revisão de Literatura: 
-    - Artigos : 02-analise-artigos/2.1-artigos.md
+  - Evolução dos Modelos Atômicos:
+    - Resumo: 01-fundamentos/1.1-resumo.md
+    - Atomismo Filosófico (400 a.C): 01-fundamentos/1.2-atomismo-filosofico.md
+    - Modelo Dalton (1803): 01-fundamentos/1.3-modelo-dalton.md
+    - Modelo Thompson (1898-1904): 01-fundamentos/1.4-modelo-thompson.md
+    - Modelo de Rutherford (1911): 01-fundamentos/1.5-modelo-rutherford.md
+    - Modelo de Bohr (1913): 01-fundamentos/1.6-modelo-bohr.md
+    - Modelo de Sommerfeld (1916): 01-fundamentos/1.7-modelo-sommerfeld.md
+    - Descobertas (1916-1926): 01-fundamentos/1.8-descobertas-1916-1926.md
+    - Modelo de Schrodinger (1926): 01-fundamentos/1.9-modelo-schrodinger.md
+    - Descobertas Após Schrödinger: 01-fundamentos/1.10-descobertas-apos-schrondinger.md
+  - Modelo Atômico Atual: 
+    - Resumo : 02-modelo-atomico-atual/2.1-resumo.md
+    - Número Quântico Principal : 02-modelo-atomico-atual/2.2-principal.md
+    - Número Quântico Secundário : 02-modelo-atomico-atual/2.3-secundario.md
+    - Número Quântico Terciário : 02-modelo-atomico-atual/2.4-magnetico.md
+    - Número Quântico Quaternário : 02-modelo-atomico-atual/2.5-quaternario.md
+  - Projeto:
+    - Resumo: 03-projeto/3.1-resumo.md
+    - Referências: 03-projeto/3.2-referencias.md
+    - Requisitos: 03-projeto/3.3-requisitos.md
+  - Artigos Selecionados:
+    - Resumo: 02-analise-artigos/2.1-artigos.md
     - Immersive Quantum : 02-analise-artigos/2.2-immersive-quantum.md
