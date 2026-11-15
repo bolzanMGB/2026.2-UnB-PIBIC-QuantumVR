@@ -22,6 +22,10 @@ markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
 
+plugins:
+  - search
+
+
 extra_javascript:
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
@@ -44,6 +48,7 @@ nav:
     - Número Quântico Secundário : 02-modelo-atomico-atual/2.3-secundario.md
     - Número Quântico Terciário : 02-modelo-atomico-atual/2.4-magnetico.md
     - Número Quântico Quaternário : 02-modelo-atomico-atual/2.5-quaternario.md
+    - Superposição : 02-modelo-atomico-atual/2.6-superposicao.md
   - Projeto:
     - Resumo: 03-projeto/3.1-resumo.md
     - Referências: 03-projeto/3.2-referencias.md

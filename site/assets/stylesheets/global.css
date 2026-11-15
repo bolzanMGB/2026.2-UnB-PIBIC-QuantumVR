@@ -3,10 +3,15 @@
   --md-typeset-a-color--hover: #ffffff;
 }
 
+/* Links gerais */
 .md-typeset a {
   color: #d1d5db !important;
   text-decoration: underline;
-  transition: color 0.3s ease, text-decoration 0.3s ease;
+  transition: color 0.3s ease;
+}
+
+.md-typeset a:visited {
+  color: #c0c0c0 !important;
 }
 
 .md-typeset a:hover {
@@ -14,8 +19,9 @@
   text-decoration: none !important;
 }
 
-.md-typeset a:visited {
-  color: #c0c0c0 !important;
+/* Navegação lateral */
+.md-nav__link {
+  transition: color 0.2s ease;
 }
 
 .md-nav__link--active {
@@ -23,33 +29,220 @@
   font-weight: bold;
 }
 
-.md-nav__link:hover{
+.md-nav__link:hover {
   color: #d1d5db !important;
-  transition: color 0.2s ease;
 }
 
+/* Centralização e espaço para a sombra */
+.md-typeset__table {
+  display: table;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 12px;
+}
 
+/* Tabelas de largura total */
 .full-width-table {
-    width: 100%;
-    table-layout: fixed;
-    border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
 }
 
-.full-width-table th,
-.full-width-table td {
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    padding: 0.75rem;
-    text-align: center;
+/* Estrutura, sombra e arredondamento */
+.md-typeset table:not([class]),
+.md-typeset .full-width-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
 }
 
-.full-width-table th {
-    text-align: center;
+/* Arredondamento na tabela inteira (funciona com rowspan/colspan) */
+.md-typeset table:not([class]),
+.md-typeset .full-width-table {
+  overflow: hidden;
 }
 
-.full-width-table td:first-child {
-    text-align: center;
+/* Células */
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td,
+.md-typeset .full-width-table th,
+.md-typeset .full-width-table td {
+  padding: 0.75rem;
+  text-align: center;
+  border: none;
 }
 
-.full-width-table td:last-child {
-    text-align: center;
+/* Cabeçalho */
+.md-typeset table:not([class]) thead th,
+.md-typeset .full-width-table thead th {
+  background-color: #e2e8f0;
+  color: #18181b;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+/* Linhas e divisórias horizontais */
+.md-typeset table:not([class]) tbody td,
+.md-typeset .full-width-table tbody td {
+  background-color: #ffffff;
+  color: #1f2937;
+  border-bottom: 1px solid #d1d5db;
+  transition: background-color 0.2s ease;
+}
+
+/* Hover das linhas */
+.md-typeset table:not([class]) tbody tr:hover td,
+.md-typeset .full-width-table tbody tr:hover td {
+  background-color: #e5e7eb;
+}
+
+/* Remove a linha escura que o tema Material desenha no hover da linha */
+.md-typeset table:not([class]) tbody tr:hover,
+.md-typeset .full-width-table tbody tr:hover {
+  box-shadow: none !important;
+  background-color: transparent !important;
+}
+
+/* Divisória vertical à direita da última célula unida (rowspan) do épico (coluna Nome) */
+.md-typeset table:not([class]) tbody td[rowspan]:nth-child(2),
+.md-typeset .full-width-table tbody td[rowspan]:nth-child(2) {
+  border-right: 1px solid #d1d5db;
+}
+
+/* Divisória vertical no cabeçalho, separando Épico de Requisito */
+.md-typeset table:not([class]) thead tr:first-child th:first-child,
+.md-typeset table:not([class]) thead tr:nth-child(2) th:nth-child(2),
+.md-typeset .full-width-table thead tr:first-child th:first-child,
+.md-typeset .full-width-table thead tr:nth-child(2) th:nth-child(2) {
+  border-right: 1px solid #cbd5e1;
+}
+
+/* Última linha sem divisória */
+.md-typeset table:not([class]) tbody tr:last-child td,
+.md-typeset .full-width-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Célula unida (rowspan) que termina no fim da tabela: sem divisória embaixo */
+.md-typeset table:not([class]) tbody td.celula-final,
+.md-typeset .full-width-table tbody td.celula-final {
+  border-bottom: none;
+}
+
+/* Links das tabelas */
+.md-typeset table:not([class]) a,
+.md-typeset table:not([class]) a:visited,
+.md-typeset table:not([class]) a:hover,
+.md-typeset .full-width-table a,
+.md-typeset .full-width-table a:visited,
+.md-typeset .full-width-table a:hover {
+  color: #000000 !important;
+  text-decoration: underline !important;
+}
+
+/* Contêiner ocupa toda a largura */
+.md-typeset__table {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Tabelas preenchem o contêiner */
+.md-typeset table:not([class]),
+.md-typeset .full-width-table {
+  display: table;
+  width: 100%;
+  table-layout: auto;
+}
+
+/* Centraliza o conteúdo de todas as células */
+.md-typeset table th,
+.md-typeset table td {
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-main__inner.md-grid,
+  .md-header__inner.md-grid,
+  .md-tabs .md-grid {
+    max-width: none;
+    margin-left: 12px;
+    margin-right: 12px;
+  }
+}
+
+/* Equipe */
+.md-typeset .qvr-equipe {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 24px 0 40px;
+}
+
+.md-typeset .qvr-equipe > a.qvr-integrante {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  width: 240px;
+  max-width: 100%;
+  padding: 28px 20px;
+
+  background: transparent !important;
+  color: var(--md-default-fg-color) !important;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 16px;
+  box-shadow: none !important;
+  text-align: center;
+  text-decoration: none !important;
+}
+
+.md-typeset .qvr-integrante img {
+  display: block;
+  width: 140px;
+  height: 140px;
+  margin: 0 0 18px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.md-typeset .qvr-integrante-nome {
+  color: inherit !important;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.md-typeset .qvr-integrante-matricula {
+  margin-top: 5px;
+  color: var(--md-default-fg-color--light) !important;
+  font-size: 14px;
+}
+
+.md-typeset .qvr-integrante:hover {
+  border-color: var(--md-accent-fg-color);
+}
+
+.md-typeset .qvr-integrante:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 4px;
+}
+
+.md-typeset .qvr-equipe > a.qvr-integrante {
+  background: #293241 !important;
+  color: #f1f5f9 !important;
+  border-color: #43516a;
+}
+
+.md-typeset .qvr-integrante-formacao {
+  margin-top: 6px;
+  color: #bac8dc;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
 }
